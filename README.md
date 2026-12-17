@@ -4,7 +4,7 @@ https://git.6666519.xyz/https://raw.githubusercontent.com/wwpanni/clashdingyue/r
 ```
 # 3xui转换模板
 ```sh
-https://raw.githubusercontent.com/wwpanni/clashdingyue/refs/heads/main/3xuimoban.yaml
+https://raw.githubusercontent.com/wwpanni/clashdingyue/refs/heads/main/3xuimoban1.yaml
 ```
 # 转换前端
 https://clash.6666519.xyz/
