@@ -2,6 +2,10 @@
 ```sh
 https://git.6666519.xyz/https://raw.githubusercontent.com/wwpanni/clashdingyue/refs/heads/main/clash.ini
 ```
+# 3xui转换模板
+```sh
+https://raw.githubusercontent.com/wwpanni/clashdingyue/refs/heads/main/3xuimoban.yaml
+```
 # 转换前端
 https://clash.6666519.xyz/
 # 69云订阅链接
