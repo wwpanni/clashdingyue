@@ -6,20 +6,13 @@ proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
-  - PROXY
-  - 🔯 故障转移
   - ♻️ 自动选择
-- name: 🔯 故障转移
-  type: fallback
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
-  url: https://www.gstatic.com/generate_204
-  tolerance: 20
-  interval: 300
+  exclude-filter: "(?i)(REJECT|拒绝)"
 - name: ♻️ 自动选择
   type: url-test
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   url: https://www.gstatic.com/generate_204
   tolerance: 20
   interval: 300
@@ -28,20 +21,18 @@ proxy-groups:
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/V2ray.png
 - name: 🏠 自建直连
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://images.icon-icons.com/107/PNG/512/china_18230.png
 - name: 🛑 广告净化
   type: select
@@ -54,200 +45,180 @@ proxy-groups:
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Steam.png
 - name: 🎮 steam
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Steam.png
 - name: ✈️ Telegram
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Telegram.png
 - name: 📺 YouTube
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/YouTube.png
 - name: 🐙 GitHub
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/github.png
 - name: 🐳 docker
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://images.icon-icons.com/2415/PNG/512/docker_plain_wordmark_logo_icon_146555.png
 - name: 🎸 rockstar
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://images.icon-icons.com/2407/PNG/512/rockstar_games_icon_146104.png
 - name: ☁️ cloudflare
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@master/icon/cloudflare.png
 - name: 🎵 TikTok
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/TikTok.png
 - name: 📸 instagram
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Instagram.png
 - name: 🎬 NETFLIX
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Netflix.png
 - name: 💳 PayPal
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/PayPal.png
 - name: 🤖 ChatGPT
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://images.icon-icons.com/4252/PNG/512/chatgpt_logo_openai_gpt_ia_line_icon_264985.png
 - name: 🔎 Google
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Google_Search.png
 - name: 🐦 twitter
   type: select
   proxies:
   - 🚀 节点选择
   - DIRECT
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://tangwenlongno1.github.io/clash-verge-rev.github.io/assets/icons/twitter.svg
 - name: 🪟 微软
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Microsoft.png
 - name: 🍎 苹果服务
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple_2.png
 - name: 🇨🇳 CN
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://images.icon-icons.com/107/PNG/512/china_18230.png
 - name: 🇨🇳 CNIP
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://images.icon-icons.com/107/PNG/512/china_18230.png
 - name: 🐟 漏网之鱼
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🔯 故障转移
   - ♻️ 自动选择
   include-all: true
-  exclude-filter: "(?i)(DIRECT|REJECT|直连|拒绝)"
+  exclude-filter: "(?i)(REJECT|拒绝)"
   icon: https://tangwenlongno1.github.io/clash-verge-rev.github.io/assets/icons/fish.svg
 rule-providers:
   zhilian_class:
